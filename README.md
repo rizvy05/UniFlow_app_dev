@@ -35,19 +35,6 @@ Download the APK from GitHub Releases and install it on your Android device.
 
 ## 🚀 Getting Started
 
-### Prerequisites
-
-- Node.js
-- npm
-- Expo development environment
-### Installation
-
-```bash
-git clone https://github.com/rizvy05/UniFlow_app_dev.git
-cd UniFlow_app_dev
-npm install
-npx expo start
-```
 ## 📂 Project Structure
 
 ```text
