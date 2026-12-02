@@ -15,6 +15,12 @@ UniFlow is an offline-first university planner app built with React Native and E
 - 🔒 **Local Storage** — Your app data stays stored locally on your device.
 
 
+## 📥 Download UniFlow
+
+**[⬇️ Download UniFlow v1.0.0 for Android](https://github.com/rizvy05/UniFlow_app_dev/releases/tag/v1.0.0)**
+
+Download the APK from GitHub Releases and install it on your Android device.
+
 > UniFlow is currently available for Android. An internet connection is not required.
 
 ## 🛠️ Tech Stack
