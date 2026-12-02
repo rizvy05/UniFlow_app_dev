@@ -1,56 +1,74 @@
-# Welcome to your Expo app 👋
+# UniFlow 🎓
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Your University Life, Organized.**
 
-## Get started
+UniFlow is an offline-first university planner app built with React Native and Expo. It helps students organize their academic schedules, manage reminders, and keep track of important dates — all in one place.
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- 📅 **Calendar** — Keep track of important academic dates.
+- 🕒 **Class Routine** — Organize and manage your weekly class schedule.
+- 🔔 **Reminders** — Set reminders for assignments, exams, and other tasks.
+- 👤 **Student Profile** — Personalize your profile and university information.
+- 🎨 **Appearance** — Customize the app's look and feel.
+- 📱 **Offline Support** — Use your planner without an internet connection.
+- 🔒 **Local Storage** — Your app data stays stored locally on your device.
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
+> UniFlow is currently available for Android. An internet connection is not required.
 
-In the output, you'll find options to open the app in a
+## 🛠️ Tech Stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- React Native
+- Expo SDK 58
+- TypeScript
+- Expo Router
+- AsyncStorage
+- Expo Notifications
+- Lucide React Native
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🚀 Getting Started
 
-## Get a fresh project
+### Prerequisites
 
-When you're ready, run:
+- Node.js
+- npm
+- Expo development environment
+### Installation
 
 ```bash
-npm run reset-project
+git clone https://github.com/rizvy05/UniFlow_app_dev.git
+cd UniFlow_app_dev
+npm install
+npx expo start
+```
+## 📂 Project Structure
+
+```text
+UniFlow/
+├── src/
+│   └── app/
+├── assets/
+├── components/
+├── constants/
+├── scripts/
+├── app.json
+├── eas.json
+└── package.json
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## 📌 Project Status
 
-### Other setup steps
+- Version: 1.0.0
+- Platform: Android
+- Application Type: Offline-first
+- Development Status: Active
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## 👨‍💻 Developer
+**Rizvy**
 
-## Learn more
+GitHub: [@rizvy05](https://github.com/rizvy05)
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+⭐ If you find UniFlow useful, consider giving this repository a star!
